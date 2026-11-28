@@ -202,8 +202,8 @@ class TemplateRenderer {
 
   MonoBitmap _stack(List<MonoBitmap> rows, int? width, String align, int gap) {
     final w = width ?? rows.fold<int>(1, (m, r) => math.max(m, r.width));
-    final h = rows.fold<int>(0, (s, r) => s + r.height) + gap * math.max(0, rows.length - 1);
-    final out = MonoBitmap(math.max(1, w), math.max(1, h));
+    final int h = rows.fold<int>(0, (s, r) => s + r.height) + gap * (rows.length > 1 ? rows.length - 1 : 0);
+    final out = MonoBitmap(w < 1 ? 1 : w, h < 1 ? 1 : h);
     var y = 0;
     for (final r in rows) {
       final x = align == 'C' ? (w - r.width) ~/ 2 : (align == 'R' ? w - r.width : 0);

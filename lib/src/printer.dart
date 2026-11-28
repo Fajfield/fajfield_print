@@ -37,7 +37,7 @@ class PrintJobResult {
       ..writeln('  printer:   $transport (${language.name})')
       ..writeln('  page:      ${render.bitmap.width} x ${render.bitmap.height} dots')
       ..writeln('  bytes:     ${bytes.length}')
-      ..writeln('  time:      render ${renderMs} ms, encode ${encodeMs} ms, send ${sendMs} ms');
+      ..writeln('  time:      render $renderMs ms, encode $encodeMs ms, send $sendMs ms');
     if (warnings.isEmpty) {
       b.writeln('  warnings:  none');
     } else {
