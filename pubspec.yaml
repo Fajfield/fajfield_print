@@ -1,6 +1,6 @@
 name: fajfield_print
 description: Print labels and receipts on any thermal printer (ESC/POS, TSPL, ZPL), any paper width, offline, from one template. Clear logs and debug previews.
-version: 0.1.0
+version: 0.1.1
 homepage: https://fajfield.com/developers/flutter/
 repository: https://github.com/Fajfield/fajfield_print
 issue_tracker: https://github.com/Fajfield/fajfield_print/issues

@@ -124,4 +124,8 @@ Elements: `text`, `box`, `ellipse`, `line`, `barcode` (code128, ean13, ean8, upc
 
 ## Status
 
-0.1.0, first version. Tested on: _add your printers here_. Report issues with `job.report()` attached.
+0.1.0 is the first release. It's built on years of ERP and warehouse printing experience, and real-printer testing is ongoing.
+
+Found a problem or a printer that doesn't behave? [Open an issue](https://github.com/Fajfield/fajfield_print/issues) with `job.report()` attached. It shows exactly what was drawn and sent, so we can fix it fast.
+
+Made by [Fajfield](https://fajfield.com): research and development for ERP, warehouse, POS and business data.
