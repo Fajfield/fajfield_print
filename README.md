@@ -9,6 +9,14 @@ Print labels and receipts on **any thermal printer, at any paper width, offline*
 - **Receipts that grow:** tables repeat per item, and everything below moves down.
 - **Never in the dark:** logs at every step, errors with a code and a hint, a debug preview, a printer check and a test page.
 
+<p>
+  <img src="https://fajfield.com/img/flutter/receipt-malayalam.png" alt="Malayalam receipt, 80 mm" width="260">
+  <img src="https://fajfield.com/img/flutter/invoice-110mm.png" alt="GST invoice on a 110 mm printer" width="260">
+  <img src="https://fajfield.com/img/flutter/product-50x25.png" alt="50 x 25 mm product label" width="260">
+</p>
+
+**Samples, templates and docs: [fajfield.com/developers/flutter](https://fajfield.com/developers/flutter/)** · Design receipts visually in the [Fajfield designer](https://fajfield.com/designer/?t=receipt-80mm), then *Print / Export → For developers → Download template*.
+
 ## Print in three lines
 
 ```dart
